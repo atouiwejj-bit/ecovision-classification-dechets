@@ -1,0 +1,7 @@
+modele,TTA,val_macro_f1,accuracy,macro_f1,temps_min
+A_mnv2_base,False,0.8908,0.8974,0.8973,3.3
+A_mnv2_base,True,0.8637,0.8921,0.8828,3.4
+B_mnv2_opt,False,0.8904,0.8947,0.8895,3.2
+B_mnv2_opt,True,0.8727,0.8974,0.8872,3.2
+C_effnetb0_opt,False,0.8944,0.9263,0.9235,4.0
+C_effnetb0_opt,True,0.8986,0.9263,0.9235,4.1
